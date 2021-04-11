@@ -2,3 +2,4 @@
 
 1 - [Curso de Google Cloud Platform (GCP)](https://www.youtube.com/watch?v=uikQQ2xAQSY&list=PLfW3im2fiA7WZDRp_DL0KgsqCEoG7-UpY&index=1) <br>
 2 - [Apresentando o Google Cloud e Montando Servidor Ubuntu | Mini Curso Servidor Web Google Cloud](https://www.youtube.com/watch?v=OfNyUEqerxg&list=PLbVYhVOKnmqZB5N9Skm5M73ySNGYzcYpw) <br>
+3 - [Networking End to End](https://www.youtube.com/watch?v=cNb7xKyya5c&list=PLIivdWyY5sqJ0oXcnZYqOnuNRsLF9H48u) <br>
