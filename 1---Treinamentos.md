@@ -10,3 +10,8 @@
 4 - [Networking End to End](https://www.youtube.com/watch?v=cNb7xKyya5c&list=PLIivdWyY5sqJ0oXcnZYqOnuNRsLF9H48u) <br>
 5 - [Google Cloud Platform - Compute Resources, Storage and Networking](https://www.youtube.com/watch?v=77_bbTQtLaU) <br>
 6 - [Google Cloud Training | Google Cloud Platform Course | Google Cloud for Beginners | Intellipaat](https://www.youtube.com/watch?v=gud65lqebrc) <br>
+
+**Outros**
+
+[Criando uma VPN com o Google Cloud Platform (GCP)](https://www.youtube.com/watch?v=Mu_gSSS2vZw) <br>
+[Google Cloud Platform GCP Free Tier e Teste Gratuíto](https://www.youtube.com/watch?v=sAL8HlwxWMY) <br>
