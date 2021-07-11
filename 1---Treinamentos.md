@@ -2,8 +2,11 @@
 
 
 1.1 - [Curso de Google Cloud Platform (GCP)](https://www.youtube.com/watch?v=fCs6SQgLlHg&list=PL1VFh9jTU4Idd5WTtB-eeLCfxwuRoCTWO) <br>
-1.2 - [Google Cloud Para Iniciantes (GCP)- Domine a Nuvem do Google](https://www.udemy.com/course/google-cloud-para-iniciantes/) <br>
-2 - [Apresentando o Google Cloud e Montando Servidor Ubuntu | Mini Curso Servidor Web Google Cloud](https://www.youtube.com/watch?v=OfNyUEqerxg&list=PLbVYhVOKnmqZB5N9Skm5M73ySNGYzcYpw) <br>
-3 - [Networking End to End](https://www.youtube.com/watch?v=cNb7xKyya5c&list=PLIivdWyY5sqJ0oXcnZYqOnuNRsLF9H48u) <br>
-4 - [Google Cloud Platform - Compute Resources, Storage and Networking](https://www.youtube.com/watch?v=77_bbTQtLaU) <br>
-5 - [Google Cloud Training | Google Cloud Platform Course | Google Cloud for Beginners | Intellipaat](https://www.youtube.com/watch?v=gud65lqebrc) <br>
+1.2 - [Webinar: Introducción a Google Cloud Platform - Conceptos Básicos (Parte 1)](https://www.youtube.com/watch?v=2YRJhq15tGM) <br>
+1.3 - [Webinar: Introducción a Google Cloud Platform - Conceptos Básicos (Parte 2)](https://www.youtube.com/watch?v=bAv8wUtECoY) <br>
+
+2 - [Google Cloud Para Iniciantes (GCP)- Domine a Nuvem do Google](https://www.udemy.com/course/google-cloud-para-iniciantes/) <br>
+3 - [Apresentando o Google Cloud e Montando Servidor Ubuntu | Mini Curso Servidor Web Google Cloud](https://www.youtube.com/watch?v=OfNyUEqerxg&list=PLbVYhVOKnmqZB5N9Skm5M73ySNGYzcYpw) <br>
+4 - [Networking End to End](https://www.youtube.com/watch?v=cNb7xKyya5c&list=PLIivdWyY5sqJ0oXcnZYqOnuNRsLF9H48u) <br>
+5 - [Google Cloud Platform - Compute Resources, Storage and Networking](https://www.youtube.com/watch?v=77_bbTQtLaU) <br>
+6 - [Google Cloud Training | Google Cloud Platform Course | Google Cloud for Beginners | Intellipaat](https://www.youtube.com/watch?v=gud65lqebrc) <br>
