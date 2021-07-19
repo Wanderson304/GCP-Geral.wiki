@@ -1,8 +1,8 @@
 **Treinamentos**
 
 
-1.1 - [Curso de Google Cloud Platform (GCP)](https://www.youtube.com/watch?v=fCs6SQgLlHg&list=PL1VFh9jTU4Idd5WTtB-eeLCfxwuRoCTWO) <br>
-1.2 - [Webinar: Introducción a Google Cloud Platform - Conceptos Básicos (Parte 1)](https://www.youtube.com/watch?v=2YRJhq15tGM) <br>
+1.1 - [Curso de Google Cloud Platform (GCP)](https://www.youtube.com/watch?v=fCs6SQgLlHg&list=PL1VFh9jTU4Idd5WTtB-eeLCfxwuRoCTWO) - OK <br>
+1.2 - [Webinar: Introducción a Google Cloud Platform - Conceptos Básicos (Parte 1)](https://www.youtube.com/watch?v=2YRJhq15tGM) - ... <br>
 1.3 - [Webinar: Introducción a Google Cloud Platform - Conceptos Básicos (Parte 2)](https://www.youtube.com/watch?v=bAv8wUtECoY) <br>
 
 2 - [Google Cloud Para Iniciantes (GCP)- Domine a Nuvem do Google](https://www.udemy.com/course/google-cloud-para-iniciantes/) <br>
