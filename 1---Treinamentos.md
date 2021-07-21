@@ -20,4 +20,5 @@
 **Outros**
 
 [Criando uma VPN com o Google Cloud Platform (GCP)](https://www.youtube.com/watch?v=Mu_gSSS2vZw) <br>
+[Como criar um VPS Windows com Google Cloud]() <br>
 [Google Cloud Platform GCP Free Tier e Teste Gratuíto](https://www.youtube.com/watch?v=sAL8HlwxWMY) <br>
