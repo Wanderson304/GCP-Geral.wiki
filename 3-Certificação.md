@@ -13,8 +13,7 @@
 [Trilha Google Cloud Associated Cloud Engineer](https://arki1.com/pt/certificacoes/associated-cloud-engineer) <br>
 
 1 - [Google Cloud Fundamentals: Core Infrastructure](https://www.youtube.com/watch?v=rbYLD76-uXY&list=PLnr9TFDs3OarNx1wh4nZUoMKFmbFl76T3) <br>
-2 - []() <br>
-3 - [Certificação Google Cloud Associate Engineer (GCP) + Bonus](https://www.udemy.com/course/certificacao-google-cloud-associate/) <br>
+2 - [Certificação Google Cloud Associate Engineer (GCP) + Bonus](https://www.udemy.com/course/certificacao-google-cloud-associate/) <br>
 
 **Google Cloud Professional Cloud Architect**
 
