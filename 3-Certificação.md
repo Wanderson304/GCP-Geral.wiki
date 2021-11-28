@@ -20,4 +20,4 @@
 [Trilha Google Cloud Professional Cloud Architect](https://arki1.com/pt/certificacoes/professional-cloud-architect) <br>
 
 1 - [Ultimate Google Certified Professional Cloud Architect 2020](https://www.udemy.com/course/google-cloud-architect-certifications/) <br>
-2 - []() <br>
+2 - [???????]() <br>
