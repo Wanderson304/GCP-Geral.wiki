@@ -2,8 +2,8 @@
 
 
 1.1 - [Curso de Google Cloud Platform (GCP)](https://www.youtube.com/watch?v=fCs6SQgLlHg&list=PL1VFh9jTU4Idd5WTtB-eeLCfxwuRoCTWO) - OK <br>
-1.2 - [Webinar: Introducción a Google Cloud Platform - Conceptos Básicos (Parte 1)](https://www.youtube.com/watch?v=2YRJhq15tGM) - ... <br>
-1.3 - [Webinar: Introducción a Google Cloud Platform - Conceptos Básicos (Parte 2)](https://www.youtube.com/watch?v=bAv8wUtECoY) <br>
+1.2 - [Webinar: Introducción a Google Cloud Platform - Conceptos Básicos (Parte 1)](https://www.youtube.com/watch?v=2YRJhq15tGM) - OK <br>
+1.3 - [Webinar: Introducción a Google Cloud Platform - Conceptos Básicos (Parte 2)](https://www.youtube.com/watch?v=bAv8wUtECoY) - ... <br>
 1.4 - [Google Cloud OnBoard](https://www.youtube.com/watch?v=qBtH-8Ph_po&list=PLCOuhjvAlGW9Jr_lsGXFQBgIKyQtJr_Lq) <br>
 
 
