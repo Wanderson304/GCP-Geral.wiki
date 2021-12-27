@@ -1,5 +1,7 @@
 **Treinamentos**
 
+[Qwiklabs](https://www.qwiklabs.com/?locale=pt_BR)<be>
+
 
 1.1 - [Curso de Google Cloud Platform (GCP)](https://www.youtube.com/watch?v=fCs6SQgLlHg&list=PL1VFh9jTU4Idd5WTtB-eeLCfxwuRoCTWO) - OK <br>
 1.2 - [Webinar: Introducción a Google Cloud Platform - Conceptos Básicos (Parte 1)](https://www.youtube.com/watch?v=2YRJhq15tGM) - OK <br>
