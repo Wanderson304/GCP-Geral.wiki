@@ -1,6 +1,7 @@
 **Treinamentos**
 
-[Qwiklabs](https://www.qwiklabs.com/?locale=pt_BR)<be>
+[Qwiklabs](https://www.qwiklabs.com/?locale=pt_BR)<br>
+[Google Cloud Tech](https://www.youtube.com/user/googlecloudplatform/playlists) <br>
 
 
 1.1 - [Curso de Google Cloud Platform (GCP)](https://www.youtube.com/watch?v=fCs6SQgLlHg&list=PL1VFh9jTU4Idd5WTtB-eeLCfxwuRoCTWO) - OK <br>
