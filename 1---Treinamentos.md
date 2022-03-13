@@ -14,6 +14,8 @@
 3.1 - [Google Cloud Plataform (GCP) do Zero ao Avançado](https://www.udemy.com/course/professional-google-cloud-architect-aprenda-sobre-google-cloud/) - ... <br>
 3.2 - [Certificação Google Cloud Associate Engineer +3 CURSOS BONUS](https://www.udemy.com/course/certificacao-google-cloud-associate/) <br>
 
+Avançar para Certificação [Google Cloud Associated Cloud Engineer]() <br>
+
 4 - [Networking End to End](https://www.youtube.com/watch?v=cNb7xKyya5c&list=PLIivdWyY5sqJ0oXcnZYqOnuNRsLF9H48u) <br>
 5 - [Google Cloud Platform - Compute Resources, Storage and Networking](https://www.youtube.com/watch?v=77_bbTQtLaU) <br>
 6 - [Google Cloud Training | Google Cloud Platform Course | Google Cloud for Beginners | Intellipaat](https://www.youtube.com/watch?v=gud65lqebrc) <br>
