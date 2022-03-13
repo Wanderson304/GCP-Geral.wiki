@@ -8,10 +8,10 @@
 1.2 - [Webinar: Introducción a Google Cloud Platform - Conceptos Básicos (Parte 1)](https://www.youtube.com/watch?v=2YRJhq15tGM) - OK <br>
 1.3 - [Webinar: Introducción a Google Cloud Platform - Conceptos Básicos (Parte 2)](https://www.youtube.com/watch?v=bAv8wUtECoY) - OK <br>
 1.3 - [Webinar GCP Google Cloud IAM + Web Console](https://www.youtube.com/watch?v=KTXyUb0ixV0) - OK <br>
-1.4 - [Google Cloud OnBoard](https://www.youtube.com/watch?v=qBtH-8Ph_po&list=PLCOuhjvAlGW9Jr_lsGXFQBgIKyQtJr_Lq) - Aula 03 - ... <br>
+1.4 - [Google Cloud OnBoard](https://www.youtube.com/watch?v=qBtH-8Ph_po&list=PLCOuhjvAlGW9Jr_lsGXFQBgIKyQtJr_Lq) - OK <br>
 
 
-2 - [Google Cloud Para Iniciantes (GCP)- Domine a Nuvem do Google](https://www.udemy.com/course/google-cloud-para-iniciantes/) <br>
+2 - [Google Cloud Para Iniciantes (GCP)- Domine a Nuvem do Google](https://www.udemy.com/course/google-cloud-para-iniciantes/) - ... <br>
 3 - [Apresentando o Google Cloud e Montando Servidor Ubuntu | Mini Curso Servidor Web Google Cloud](https://www.youtube.com/watch?v=OfNyUEqerxg&list=PLbVYhVOKnmqZB5N9Skm5M73ySNGYzcYpw) <br>
 
 3.1 - [Google Cloud Plataform (GCP) do Zero ao Avançado](https://www.udemy.com/course/professional-google-cloud-architect-aprenda-sobre-google-cloud/) <br>
