@@ -11,9 +11,6 @@
 1.4 - [Google Cloud OnBoard](https://www.youtube.com/watch?v=qBtH-8Ph_po&list=PLCOuhjvAlGW9Jr_lsGXFQBgIKyQtJr_Lq) - OK <br>
 
 2 - [Apresentando o Google Cloud e Montando Servidor Ubuntu | Mini Curso Servidor Web Google Cloud](https://www.youtube.com/watch?v=OfNyUEqerxg&list=PLbVYhVOKnmqZB5N9Skm5M73ySNGYzcYpw) -   ... <br>
-3 - [Google Cloud Para Iniciantes (GCP)- Domine a Nuvem do Google](https://www.udemy.com/course/google-cloud-para-iniciantes/) <br>
-
-
 3.1 - [Google Cloud Plataform (GCP) do Zero ao Avançado](https://www.udemy.com/course/professional-google-cloud-architect-aprenda-sobre-google-cloud/) <br>
 3.2 - [Certificação Google Cloud Associate Engineer +3 CURSOS BONUS](https://www.udemy.com/course/certificacao-google-cloud-associate/) <br>
 
