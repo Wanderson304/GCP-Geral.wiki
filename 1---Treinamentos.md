@@ -16,7 +16,7 @@
 
 Avançar para Certificação [Google Cloud Associated Cloud Engineer](https://github.com/Wanderson304/GCP-Geral/wiki/3-Certifica%C3%A7%C3%A3o) <br>
 
-4 - [Networking End to End](https://www.youtube.com/watch?v=cNb7xKyya5c&list=PLIivdWyY5sqJ0oXcnZYqOnuNRsLF9H48u) - Aula 2 - ... <br>
+4 - [Networking End to End](https://www.youtube.com/watch?v=cNb7xKyya5c&list=PLIivdWyY5sqJ0oXcnZYqOnuNRsLF9H48u) - Aula 3 - OK <br>
 5 - [Google Cloud Platform - Compute Resources, Storage and Networking](https://www.youtube.com/watch?v=77_bbTQtLaU) <br>
 6 - [Google Cloud Training | Google Cloud Platform Course | Google Cloud for Beginners | Intellipaat](https://www.youtube.com/watch?v=gud65lqebrc) <br>
 
