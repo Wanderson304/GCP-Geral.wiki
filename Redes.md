@@ -1,5 +1,7 @@
 **Redes**
 
+[Doc refernecia de arquitetura de redes](https://cloud.google.com/architecture/networking?hl=pt-br) <br>
+
 1 - [Google Cloud Networking](https://www.youtube.com/watch?v=agAzJVY3oso) <br>
 2 - [GCP Networking 101](https://www.youtube.com/watch?v=FoGzA8ZL-k4) <br>
 3 - [Networking End to End](https://www.youtube.com/watch?v=cNb7xKyya5c&list=PLIivdWyY5sqJ0oXcnZYqOnuNRsLF9H48u) <br>
