@@ -11,15 +11,15 @@
 1.3 - [Webinar GCP Google Cloud IAM + Web Console](https://www.youtube.com/watch?v=KTXyUb0ixV0) - OK <br>
 1.4 - [Google Cloud OnBoard](https://www.youtube.com/watch?v=qBtH-8Ph_po&list=PLCOuhjvAlGW9Jr_lsGXFQBgIKyQtJr_Lq) - OK <br>
 
-2.0 - [GCP Associate Cloud Engineer](https://www.youtube.com/watch?v=vO5bJHpBakk&list=PLz3hnOImntAMIUWdk5jlEOr64cIVcfGq1) <br>
-2.1 - [Apresentando o Google Cloud e Montando Servidor Ubuntu | Mini Curso Servidor Web Google Cloud](https://www.youtube.com/watch?v=OfNyUEqerxg&list=PLbVYhVOKnmqZB5N9Skm5M73ySNGYzcYpw) - OK <br>
-3.1 - [Google Cloud Plataform (GCP) do Zero ao Avançado](https://www.udemy.com/course/professional-google-cloud-architect-aprenda-sobre-google-cloud/) - ... <br>
+2.0 - [Apresentando o Google Cloud e Montando Servidor Ubuntu | Mini Curso Servidor Web Google Cloud](https://www.youtube.com/watch?v=OfNyUEqerxg&list=PLbVYhVOKnmqZB5N9Skm5M73ySNGYzcYpw) - OK <br>
+2.1 - [GCP Associate Cloud Engineer](https://www.youtube.com/watch?v=vO5bJHpBakk&list=PLz3hnOImntAMIUWdk5jlEOr64cIVcfGq1) <br>
+3.1 - [Google Cloud Plataform (GCP) do Zero ao Avançado](https://www.udemy.com/course/professional-google-cloud-architect-aprenda-sobre-google-cloud/) <br>
 3.2 - [Certificação Google Cloud Associate Engineer +3 CURSOS BONUS](https://www.udemy.com/course/certificacao-google-cloud-associate/) <br>
 
 Avançar para Certificação [Google Cloud Associated Cloud Engineer](https://github.com/Wanderson304/GCP-Geral/wiki/3-Certifica%C3%A7%C3%A3o) <br>
 
-4 - [Networking End to End](https://www.youtube.com/watch?v=cNb7xKyya5c&list=PLIivdWyY5sqJ0oXcnZYqOnuNRsLF9H48u) - OK <br>
-5 - [Google Cloud Platform - Compute Resources, Storage and Networking](https://www.youtube.com/watch?v=77_bbTQtLaU) - ... <br>
+4 - [Networking End to End](https://www.youtube.com/watch?v=cNb7xKyya5c&list=PLIivdWyY5sqJ0oXcnZYqOnuNRsLF9H48u) <br>
+5 - [Google Cloud Platform - Compute Resources, Storage and Networking](https://www.youtube.com/watch?v=77_bbTQtLaU) <br>
 6 - [Google Cloud Training | Google Cloud Platform Course | Google Cloud for Beginners | Intellipaat](https://www.youtube.com/watch?v=gud65lqebrc) <br>
 
 **Outros**
