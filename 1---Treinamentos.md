@@ -1,5 +1,6 @@
 **Treinamentos**
 
+[Doc GCP](https://cloud.google.com/docs?hl=pt-br) <br>
 [Qwiklabs](https://www.qwiklabs.com/?locale=pt_BR)<br>
 [Google Cloud Tech](https://www.youtube.com/user/googlecloudplatform/playlists) <br>
 [Tutoriais](https://console.cloud.google.com/getting-started?project=test-335706) <br>
