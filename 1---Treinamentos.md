@@ -14,7 +14,6 @@
 2.0 - [Apresentando o Google Cloud e Montando Servidor Ubuntu | Mini Curso Servidor Web Google Cloud](https://www.youtube.com/watch?v=OfNyUEqerxg&list=PLbVYhVOKnmqZB5N9Skm5M73ySNGYzcYpw) - OK <br>
 2.1 - [GCP Associate Cloud Engineer](https://www.youtube.com/watch?v=vO5bJHpBakk&list=PLz3hnOImntAMIUWdk5jlEOr64cIVcfGq1) <br>
 3.1 - [Google Cloud Plataform (GCP) do Zero ao Avançado](https://www.udemy.com/course/professional-google-cloud-architect-aprenda-sobre-google-cloud/) <br>
-3.2 - [Certificação Google Cloud Associate Engineer +3 CURSOS BONUS](https://www.udemy.com/course/certificacao-google-cloud-associate/) <br>
 
 Avançar para Certificação [Google Cloud Associated Cloud Engineer](https://github.com/Wanderson304/GCP-Geral/wiki/3-Certifica%C3%A7%C3%A3o) <br>
 
