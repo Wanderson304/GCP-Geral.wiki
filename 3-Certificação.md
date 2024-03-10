@@ -1,6 +1,7 @@
 **Certificação**
 
 [Roteiro Certificações GCP](https://arki1.com/pt/certificacoes) <br>
+[Programa de certificação gratuito](https://cloud.google.com/innovators/innovatorsplus?hl=pt-br) <br>
 
 **Site de treinamentos**
 
