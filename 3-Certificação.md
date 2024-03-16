@@ -11,7 +11,6 @@
 **Google Cloud Associated Cloud Engineer**
 
 [Informações sobre o exame](https://cloud.google.com/learn/certification/cloud-engineer?hl=pt-br) <br>
-[Trilha de aprendizagem Google Cloud Associated Cloud Engineer](https://www.cloudskillsboost.google/paths/11?hl=pt-br) <br>
 
 1 - [Google Cloud Fundamentals: Core Infrastructure](https://www.youtube.com/watch?v=rbYLD76-uXY&list=PLnr9TFDs3OarNx1wh4nZUoMKFmbFl76T3) <br>
 2 - [Certificação Google Cloud Associate Engineer (GCP) + Bonus](https://www.udemy.com/course/certificacao-google-cloud-associate/) <br>
