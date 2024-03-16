@@ -18,12 +18,13 @@
 2.1 - [GCP sem Mistérios](https://www.youtube.com/watch?v=M5F6kHSvMoE) - OK <br>
 2.2 - [GCP Associate Cloud Engineer](https://www.youtube.com/watch?v=vO5bJHpBakk&list=PLz3hnOImntAMIUWdk5jlEOr64cIVcfGq1) - Aula 02 - 00:15:00 <br>
 3.1 - [Google Cloud Plataform (GCP) do Zero ao Avançado](https://www.udemy.com/course/professional-google-cloud-architect-aprenda-sobre-google-cloud/) <br>
-
-Avançar para Certificação [Google Cloud Associated Cloud Engineer](https://github.com/Wanderson304/GCP-Geral/wiki/3-Certifica%C3%A7%C3%A3o) <br>
+3.4 - [Trilha de aprendizagem Google Cloud Associated Cloud Engineer](https://www.cloudskillsboost.google/paths/11?hl=pt-br) <br>
 
 4 - [Networking End to End](https://www.youtube.com/watch?v=cNb7xKyya5c&list=PLIivdWyY5sqJ0oXcnZYqOnuNRsLF9H48u) <br>
 5 - [Google Cloud Platform - Compute Resources, Storage and Networking](https://www.youtube.com/watch?v=77_bbTQtLaU) <br>
 6 - [Google Cloud Training | Google Cloud Platform Course | Google Cloud for Beginners | Intellipaat](https://www.youtube.com/watch?v=gud65lqebrc) <br>
+
+[Avançar para Certificação Google Cloud Associated Cloud Engineer](https://github.com/Wanderson304/GCP-Geral/wiki/3-Certifica%C3%A7%C3%A3o) <br>
 
 **Outros**
 
