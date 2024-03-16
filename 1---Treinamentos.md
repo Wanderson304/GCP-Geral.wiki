@@ -26,7 +26,7 @@
 5 - [Google Cloud Platform - Compute Resources, Storage and Networking](https://www.youtube.com/watch?v=77_bbTQtLaU) <br>
 6 - [Google Cloud Training | Google Cloud Platform Course | Google Cloud for Beginners | Intellipaat](https://www.youtube.com/watch?v=gud65lqebrc) <br>
 
-[[Avançar para Certificação Google Cloud Professional Cloud Architect]] <br>
+[[Avançar para ]] - [FORMAÇÃO]() <br>
 
 **Outros**
 
