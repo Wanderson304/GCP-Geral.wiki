@@ -1,5 +1,6 @@
 **VM**
 
+[Configuração máquina virtual Google Cloud](https://www.youtube.com/watch?v=AbPI74rkDyY) <br>
 [Como CRIAR um COMPUTADOR VIRTUAL | Google CLOUD](https://www.youtube.com/watch?v=yN4Wpx94ebk) <br>
 [GCP: Criar VM no Google Cloud](https://www.youtube.com/watch?v=g4UKax0nNcQ) <br>
 
