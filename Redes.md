@@ -1,5 +1,6 @@
 **Redes**
 
+[Doc VCP](https://cloud.google.com/vpc/docs/vpc?hl=pt-br) <br>
 [Doc refernecia de arquitetura de redes](https://cloud.google.com/architecture/networking?hl=pt-br) <br>
 
 1 - [Google Cloud Networking](https://www.youtube.com/watch?v=agAzJVY3oso) <br>
