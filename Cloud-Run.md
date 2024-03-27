@@ -5,4 +5,5 @@
 [GCP: Wordpress no Google Cloud Run](https://www.youtube.com/watch?v=wGDo1Gd7iBQ) <br>
 [Hello Cloud Run](https://www.youtube.com/watch?v=280og6Z0CgY) <br>
 [Tudo sobre Google Cloud Run - Não gerencie mais servidores!](https://www.youtube.com/watch?v=psX4d9A21pg) <br>
+[Os primeiros passos com GKE e Cloud Run](https://www.youtube.com/watch?v=AWu46OIK7tk) <br>
 
