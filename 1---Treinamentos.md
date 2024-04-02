@@ -17,7 +17,7 @@
 2.0 - [Apresentando o Google Cloud e Montando Servidor Ubuntu | Mini Curso Servidor Web Google Cloud](https://www.youtube.com/watch?v=OfNyUEqerxg&list=PLbVYhVOKnmqZB5N9Skm5M73ySNGYzcYpw) - OK <br>
 2.1 - [GCP sem Mistérios](https://www.youtube.com/watch?v=M5F6kHSvMoE) - OK <br>
 3.2 - [Google Cloud Platform GCP](https://www.youtube.com/playlist?list=PLOTvbXPEteE43hG_n7S6idlS94vIGhynM) - OK <br>
-3.3 - [GCP Mão na massa](https://www.youtube.com/watch?v=o3aTA1n8bCw&list=PLsA_kcShOU63IDsDBTwfXroRTiwRSm_NJ) <br>
+3.3 - [GCP Mão na massa](https://www.youtube.com/watch?v=o3aTA1n8bCw&list=PLsA_kcShOU63IDsDBTwfXroRTiwRSm_NJ) - ... <br>
 3.4 - [GCP Associate Cloud Engineer](https://www.youtube.com/watch?v=vO5bJHpBakk&list=PLz3hnOImntAMIUWdk5jlEOr64cIVcfGq1) - Aula 02 - 00:17:00 <br>
 3.5 - [Google Cloud Plataform (GCP) do Zero ao Avançado](https://www.udemy.com/course/professional-google-cloud-architect-aprenda-sobre-google-cloud/) <br>
 3.6 - [Trilha de aprendizagem Google Cloud Associated Cloud Engineer](https://www.cloudskillsboost.google/paths/11?hl=pt-br) <br>
